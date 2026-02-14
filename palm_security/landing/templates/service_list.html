@@ -1,0 +1,33 @@
+
+{% block content %}
+<div class="container mt-5">
+    <h2>Manage Services</h2>
+    <a href="{% url 'admin_service_create' %}" class="btn btn-success mb-3">Add New Service</a>
+    <table class="table table-bordered">
+        <thead>
+            <tr>
+                <th>#</th>
+                <th>Name</th>
+                <th>Description</th>
+                <th>Price</th>
+                <th>Active</th>
+                <th>Actions</th>
+            </tr>
+        </thead>
+        <tbody>
+            {% for service in services %}
+            <tr>
+                <td>{{ forloop.counter }}</td>
+                <td>{{ service.name }}</td>
+                <td>{{ service.description }}</td>
+                <td>{{ service.price }}</td>
+                <td>{{ service.is_active }}</td>
+                <td>
+                    <a href="{% url 'admin_service_edit' service.id %}" class="btn btn-primary btn-sm">Edit</a>
+                </td>
+            </tr>
+            {% endfor %}
+        </tbody>
+    </table>
+</div>
+{% endblock %}

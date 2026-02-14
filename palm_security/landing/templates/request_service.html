@@ -1,0 +1,11 @@
+
+<div class="container mt-5">
+    <h3>Request Service: {{ service.name }}</h3>
+    <form method="post">
+        {% csrf_token %}
+        {{ form.as_p }}
+        <button type="submit" class="btn btn-primary">Submit Request</button>
+        <a href="{% url 'service_list' %}" class="btn btn-secondary">Back to Services</a>
+    </form>
+</div>
+

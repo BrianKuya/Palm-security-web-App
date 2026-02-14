@@ -1,0 +1,87 @@
+<div class="container mt-5">
+    <h2 class="mb-4 text-center" style="font-family: 'Arial', sans-serif; color: #2c3e50;">Register Worker</h2>
+    <div class="card shadow-sm">
+        <div class="card-body">
+            <form method="post">
+                {% csrf_token %}
+                <div class="form-group">
+                    {{ form.as_p }}
+                </div>
+                <button type="submit" class="btn btn-primary btn-block py-2 mt-3" style="font-size: 1.1em;">Register</button>
+            </form>
+        </div>
+    </div>
+</div>
+<style>
+    body {
+    font-family: 'Arial', sans-serif;
+    background-color: #f4f7f6;
+}
+
+h2 {
+    color: #2c3e50;
+    font-size: 2em;
+    font-weight: 700;
+    margin-bottom: 30px;
+}
+
+.card {
+    border-radius: 10px;
+    border: none;
+    background-color: #fff;
+}
+
+.card-body {
+    padding: 30px;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-control {
+    border-radius: 10px;
+    border: 1px solid #ccc;
+    padding: 12px;
+    font-size: 1em;
+    transition: all 0.3s ease;
+}
+
+.form-control:focus {
+    border-color: #3498db;
+    box-shadow: 0 0 5px rgba(52, 152, 219, 0.5);
+}
+
+.btn {
+    border-radius: 10px;
+    font-weight: bold;
+}
+
+.btn-primary {
+    background-color: #3498db;
+    border: none;
+}
+
+.btn-primary:hover {
+    background-color: #2980b9;
+}
+
+.btn-secondary {
+    background-color: #95a5a6;
+    border: none;
+}
+
+.btn-secondary:hover {
+    background-color: #7f8c8d;
+}
+
+.btn-block {
+    width: 100%;
+}
+
+.form-group label {
+    font-weight: bold;
+    color: #34495e;
+}
+
+</style>

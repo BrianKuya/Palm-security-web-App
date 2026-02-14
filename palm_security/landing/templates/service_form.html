@@ -1,0 +1,12 @@
+
+{% block content %}
+<div class="container mt-5">
+    <h2>{{ form.instance.id|yesno:"Edit Service,Add New Service" }}</h2>
+    <form method="post">
+        {% csrf_token %}
+        {{ form.as_p }}
+        <button type="submit" class="btn btn-primary">Save</button>
+        <a href="{% url 'admin_service_list' %}" class="btn btn-secondary">Cancel</a>
+    </form>
+</div>
+{% endblock %}
